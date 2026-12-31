@@ -1,68 +1,45 @@
-# 𓆩 ⚡ Muhammad Nadeem ⚡ 𓆪
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+DevOps+Engineer;AWS+Cloud+Practitioner;Learning+%26+Building+Every+Day;Automate.+Deploy.+Scale](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Aspiring+DevOps+Engineer;AWS+Cloud+Practitioner;Learning+%26+Building+Every+Day;Automate.+Deploy.+Scale)." />
-\</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7c3aed&height=190&section=header&text=Muhammad%20Nadeem&fontColor=ffffff&fontSize=44" width="100%" alt="Muhammad Nadeem" />
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Nadeem4054&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=Nadeem4054\&label=Profile%20Views\&color=blueviolet\&style=flat)" />
-\</p>
+<img src="https://anya-github-stats.vercel.app/api/typing?text=Aspiring+DevOps+Engineer&color=BB9AF7&size=32&center=true" alt="Aspiring DevOps Engineer" />
 
----
+**AWS Cloud Practitioner | Passionate about Cloud, Automation & Infrastructure**
 
-## 🍃 About Me
+[![GitHub](https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=bb9af7)](https://github.com/Nadeem4054)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge)](https://pk.linkedin.com/in/muhammad-nadeem4054)
 
-- **Name:** Muhammad Nadeem
-- **Education:** BS Computer Science Graduate 🎓
-- **Location:** Pakistan 🇵🇰
-- **Background:** MERN Stack Development
-- **Focus:** DevOps & Cloud Engineering ☁️
-- **Interests:** Linux, Automation, Cloud Infrastructure
-- **Skills:** AWS, Docker, Linux, GitHub Actions, Bash
-- **Learning:** Kubernetes & Terraform 🚀
-- **Certification:** AWS Certified Cloud Practitioner 🏅
-- **Open to:** DevOps Internships & Junior Cloud Roles 🤝
+</div>
 
----
+## 🚀 Skills
 
-## ⚡ Tech Stack
+<div align="center">
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,githubactions,linux,bash,python,git,github](https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,githubactions,linux,bash,python,git,github)" /> \</p>
+<img src="https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,terraform,ansible,git,githubactions,bash,python&perline=5&theme=dark" alt="AWS, Linux, Docker, Kubernetes, Terraform, Ansible, Git, GitHub Actions, Bash, Python" />
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb](https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb)" /> \</p>
+![CI/CD](https://img.shields.io/badge/CI%2FCD-7c3aed?style=for-the-badge)
 
----
+</div>
 
-## 🏅 Certifications
+## 📚 Currently Learning
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-orange?style=for-the-badge&logo=amazonaws](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-orange?style=for-the-badge\&logo=amazonaws)" />
-\</p>
+- Kubernetes
+- Terraform
+- Argo CD
+- Prometheus & Grafana
 
----
+## 🎯 Hobbies
+
+💻 Coding · 🏋️ Gym · 🏏 Cricket · 🌱 Learning New Technologies · 🤖 Exploring AI Tools
 
 ## 📊 GitHub Stats
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Nadeem4054&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Nadeem4054\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nadeem4054&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Nadeem4054\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<img src="https://anya-github-stats.vercel.app/api/stats?username=Nadeem4054&theme=tokyonight" alt="GitHub stats" />
+<img src="https://anya-github-stats.vercel.app/api/streak?username=Nadeem4054&theme=tokyonight" alt="GitHub streak" />
+<img src="https://anya-github-stats.vercel.app/api/langstack?username=Nadeem4054&theme=tokyonight&limit=8" alt="Languages" />
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Nadeem4054&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Nadeem4054\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:1a1b27&height=120&section=footer" width="100%" alt="" />
 
----
-
-## 🌐 Connect With Me
-
-\<p align="center">   \<a href="[https://github.com/Nadeem4054](https://github.com/Nadeem4054)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/muhammad-nadeem-358186330/](https://www.linkedin.com/in/muhammad-nadeem-358186330/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://my-portfolio-eta-green-41.vercel.app](https://my-portfolio-eta-green-41.vercel.app)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-2ea44f?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-2ea44f?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a> \</p>
-
----
-
-\<p align="center">
-&#x20; \<i>"Learn. Build. Automate. Repeat." ⚡\</i>
-\</p>
+</div>
